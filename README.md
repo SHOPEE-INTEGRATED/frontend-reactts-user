@@ -10,13 +10,13 @@
     <a href="https://vite.dev"><img src="https://img.shields.io/badge/Bundler-Vite%208-646CFF?style=flat-square&logo=vite" alt="Vite 8" /></a>
     <a href="https://tailwindcss.com"><img src="https://img.shields.io/badge/Styling-Tailwind%20CSS%20v4-38B2AC?style=flat-square&logo=tailwindcss" alt="Tailwind CSS v4" /></a>
     <a href="https://echarts.apache.org"><img src="https://img.shields.io/badge/Charts-Apache%20ECharts-AA344D?style=flat-square&logo=apacheecharts" alt="Apache ECharts" /></a>
-    <a href="https://github.com/SHOPEE-INTREGATED/frontend-reactts-user/actions"><img src="https://img.shields.io/github/actions/workflow/status/SHOPEE-INTREGATED/frontend-reactts-user/ci.yml?branch=main&style=flat-square&logo=github-actions&label=CI" alt="CI Status" /></a>
+    <a href="https://github.com/SHOPEE-INTEGRATED/frontend-reactts-user/actions"><img src="https://img.shields.io/github/actions/workflow/status/SHOPEE-INTEGRATED/frontend-reactts-user/ci.yml?branch=main&style=flat-square&logo=github-actions&label=CI" alt="CI Status" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="MIT License" /></a>
   </p>
   <br />
 </div>
 
-> Repositori Backend: [**`SHOPEE-INTREGATED/backend-laravel`**](https://github.com/SHOPEE-INTREGATED/backend-laravel) | Profil Organisasi: [**`SHOPEE-INTREGATED`**](https://github.com/SHOPEE-INTREGATED)
+> Repositori Backend: [**`SHOPEE-INTEGRATED/backend-laravel`**](https://github.com/SHOPEE-INTEGRATED/backend-laravel) | Profil Organisasi: [**`SHOPEE-INTEGRATED`**](https://github.com/SHOPEE-INTEGRATED)
 
 ---
 
@@ -73,7 +73,7 @@ flowchart LR
 ### 2. Langkah Menjalankan
 ```powershell
 # 1. Clone repositori & masuk ke direktori frontend
-git clone https://github.com/SHOPEE-INTREGATED/frontend-reactts-user.git
+git clone https://github.com/SHOPEE-INTEGRATED/frontend-reactts-user.git
 cd frontend-reactts-user
 
 # 2. Pasang dependensi
